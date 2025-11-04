@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
-class Karyawan extends Authenticatable
+class karyawan extends Authenticatable
 {
 
     use HasFactory, Notifiable;
@@ -20,6 +20,7 @@ class Karyawan extends Authenticatable
         'jabatan',
         'no_hp',
         'password',
+        'foto', // <-- BARIS INI DITAMBAHKAN/DIPERBAIKI
     ];
 
 
